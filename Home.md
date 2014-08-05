@@ -27,8 +27,7 @@ understands this model and can lead you through the steps of preparing
 your repository for git-flow, adding a feature or making a release
 etc.
 
-http://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-gi\
-t-flow/
+http://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/
 
 This explains the model more and how to use sourcetree with it.
 
