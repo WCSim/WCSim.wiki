@@ -17,7 +17,7 @@ The repository contains the following branches:
 
 Releases will be tags on the master branch.
 
-For more detaus we are using the git-flow development model.  You can read
+For more details we are using the git-flow development model.  You can read
 about it here:
 
 http://nvie.com/posts/a-successful-git-branching-model/
