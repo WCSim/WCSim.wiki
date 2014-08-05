@@ -1,4 +1,10 @@
-Welcome to the WCSim wiki!
+# Welcome to the WCSim wiki!
+
+## Introduction
+
+WCSim is a very flexible GEANT4 based program for developing and simulating large water Cherenkov detectors. WCSim has very few external dependencies.  It relies on only ROOT and Geant4.  For build instructions etc see the README file.
+
+## GitHub Info
 
 This version of WCSim has been moved to GitHub.  You should make new
 features by making a feature branch off of develop and then ask for a
@@ -30,4 +36,3 @@ etc.
 http://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/
 
 This explains the model more and how to use sourcetree with it.
-
