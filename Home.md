@@ -1,0 +1,34 @@
+Welcome to the WCSim wiki!
+
+This version of WCSim has been moved to GitHub.  You should make new
+features by making a feature branch off of develop and then ask for a
+pull request.
+
+The repository contains the following branches:
+
+- master: This is only for official releases.  Do not put development here.
+
+- development: This is the development branch.  Feature branches start here.
+
+- feature: These are branches where you work on new features.
+
+- archive: These are old historical work branches from the WCSim Duke
+  SVN repository.
+
+Releases will be tags on the master branch.
+
+For more detaus we are using the git-flow development model.  You can read
+about it here:
+
+http://nvie.com/posts/a-successful-git-branching-model/
+
+I can recommend using the graphical browser sourcetree which
+understands this model and can lead you through the steps of preparing
+your repository for git-flow, adding a feature or making a release
+etc.
+
+http://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-gi\
+t-flow/
+
+This explains the model more and how to use sourcetree with it.
+
