@@ -28,11 +28,11 @@ about it here:
 
 http://nvie.com/posts/a-successful-git-branching-model/
 
-I can recommend using the graphical browser sourcetree which
+If you are using a Mac I can recommend using the graphical browser sourcetree which
 understands this model and can lead you through the steps of preparing
 your repository for git-flow, adding a feature or making a release
-etc.
+etc.  There are other tools avaliable to do this also.
 
 http://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/
 
-This explains the model more and how to use sourcetree with it.
+This explains the model more and as an example shows how to use sourcetree with it.  This can also all be done on the command line.
