@@ -34,3 +34,7 @@ etc.  There are other tools avaliable to do this also.
 http://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git-flow/
 
 This explains the model more and as an example shows how to use sourcetree with it.  This can also all be done on the command line.
+
+## Tutorials
+
+Tutorials highlighting the basic features of WCSim are available. For a tutorial topics are currently limited to [how to make your own detector](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-make-your-own-detector). Check back soon as more tutorials should become available. 
