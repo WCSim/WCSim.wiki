@@ -37,4 +37,4 @@ This explains the model more and as an example shows how to use sourcetree with 
 
 ## Tutorials
 
-Tutorials highlighting the basic features of WCSim are available. Tutorial topics are currently limited to [how to make your own detector](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-make-your-own-detector). Check back soon as more tutorials should become available. 
+Tutorials highlighting the basic features of WCSim are available. Tutorial topics are currently limited to [how to set up GitHub for WCSim ](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-set-up-GitHub-%28in-the-context-of-WCSim%29) and [how to make your own detector](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-make-your-own-detector). Check back soon as more tutorials should become available. 
