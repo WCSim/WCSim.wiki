@@ -146,6 +146,10 @@ Other things you can try:
 * Try changing the mu- particles to e-
 * Try adding in different types of PMTs. Because different PMTs have different values for WCPMTExposeHeight, you might need to set WCBarrelPMTOffset=WCPMTExposeHeight to ensure the cap PMTs don’t overlap with the side PMTs. 
 * Use novis.mac to simulate events in your detector. You lose the ability to visualize your detector, but you will notice that the simulation runs much faster.  
+* Do the tutorial on [how to add your own photosensor](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-add-your-own-photdetector) and try making a new detector configuration with your photosensor. 
+
+Further reading
+* The [detector documentation](https://github.com/WCSim/WCSim/tree/develop/doc) contains more information on setting up a detector in WCSim. Some of the figures in this tutorial were copied from the manual. 
 
 
 
