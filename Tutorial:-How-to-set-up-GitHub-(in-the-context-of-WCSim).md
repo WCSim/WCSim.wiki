@@ -85,4 +85,4 @@ Go to the [organization page](https://github.com/WCSim) for WCSim. You will see 
 * Try browsing through the WCSim code from the repository page. 
 
 ### Want to start playing around with the WCSim code? 
-Try out the tutorial on [how to make your own detector](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-make-your-own-detector). 
+Try out the tutorials on [how to add your own photosensor ](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-add-your-own-photdetector) or [how to make your own detector](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-make-your-own-detector). 
