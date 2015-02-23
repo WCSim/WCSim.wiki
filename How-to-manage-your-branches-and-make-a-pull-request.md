@@ -1,4 +1,4 @@
-## In this How To, you will learn:
+## In this help document you will learn:
 * How to create a branch
 * The naming convention we will use for branches 
 * How to commit using git
