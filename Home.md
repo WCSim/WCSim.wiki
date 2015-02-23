@@ -35,6 +35,6 @@ http://blog.sourcetreeapp.com/2012/08/01/smart-branching-with-sourcetree-and-git
 
 This explains the model more and as an example shows how to use sourcetree with it.  This can also all be done on the command line.
 
-## Tutorials
+## Tutorials and help documents
 
-Tutorials highlighting the basic features of WCSim are available. Tutorial topics are [how to set up GitHub for WCSim ](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-set-up-GitHub-%28in-the-context-of-WCSim%29), [how to add your own photosensor](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-add-your-own-photdetector), and [how to make your own detector](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-make-your-own-detector). Check back soon as more tutorials should become available. 
+Tutorials highlighting the basic features of WCSim are available. Tutorial topics are [how to set up GitHub for WCSim ](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-set-up-GitHub-%28in-the-context-of-WCSim%29), [how to add your own photosensor](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-add-your-own-photdetector), and [how to make your own detector](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-make-your-own-detector). A help document on [how to manage your branches and how to make a pull request](https://github.com/WCSim/WCSim/wiki/How-to-manage-your-branches-and-make-a-pull-request) is also available. 
