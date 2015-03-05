@@ -67,5 +67,8 @@ If the files you are working on move ahead in the upstream code (if someone else
 * If you do get a conflict message, you will need to manually resolve them. There is a [helpful GitHub article](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/) which explains how to do this. 
 * If you have already pushed your feature branch to the origin before updating, you will need to do this again. Type: `git push origin <branchname>` 
 
-
+## Further Reading  
+* A good article on commands used to manage branches can be found [here](https://www.atlassian.com/git/tutorials/using-branches).
+* The GitHub help article on making pull requests can be found [here](https://help.github.com/articles/using-pull-requests/).  
+* The GitHub help article on keeping your fork synced can be found [here](https://help.github.com/articles/syncing-a-fork/).
 
