@@ -9,6 +9,7 @@ setenv G4LIB             ${BASE}/geant4.9.4.p01/lib
 setenv CLHEP_BASE_DIR    ${BASE}/clhep-2.1.0.1
 setenv LD_LIBRARY_PATH   ${G4LIB}/${G4SYSTEM}:${CLHEP_BASE_DIR}/lib:${LD_LIBRARY_PATH}
 
+# DATADIR is the directory where your Geant data files are stored
 setenv DATADIR  /var/phy/project/hep/neutrino/soft/geant4/data-files
 setenv G4LEVELGAMMADATA       ${DATADIR}/PhotonEvaporation2.1
 setenv G4RADIOACTIVEDATA      ${DATADIR}/RadioactiveDecay3.3
