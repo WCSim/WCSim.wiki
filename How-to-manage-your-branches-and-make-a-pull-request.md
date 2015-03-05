@@ -41,7 +41,7 @@ If you do not see this option, select the ![screen shot 2015-02-23 at 3 06 53 pm
 
 ![screen shot 2015-02-23 at 3 24 36 pm](https://cloud.githubusercontent.com/assets/1578443/6336360/1fcad61e-bb70-11e4-9a4b-41ee9173c937.png)  
 
-Click the ![screen shot 2015-02-23 at 3 25 15 pm](https://cloud.githubusercontent.com/assets/1578443/6336378/39bee02e-bb70-11e4-82df-e57bb915cd16.png) button on the top right to create a pull request. Make sure that your base fork is set to **WCSim/WCSim** and that your base is set to **develop**. Your head fork should be **UserName/WCSim** and your compare should be **branchname**. It should look something like this: 
+Click the ![screen shot 2015-02-23 at 3 25 15 pm](https://cloud.githubusercontent.com/assets/1578443/6336378/39bee02e-bb70-11e4-82df-e57bb915cd16.png) button on the top right to create a pull request. Make sure that your base fork is set to **WCSim/WCSim** and that your base is set to **develop**. Your head fork should be **UserName/WCSim** and your compare should be **branchname**. It should look something like this (note: if you see this message saying that your branch can't be automatically merged, see the section on what to do if [the upstream WCSim code moves ahead while I am working](https://github.com/WCSim/WCSim/wiki/How-to-manage-your-branches-and-make-a-pull-request#what-if-the-upstream-wcsim-code-moves-ahead-while-i-am-working)).
 
 ![screen shot 2015-02-23 at 4 45 54 pm](https://cloud.githubusercontent.com/assets/1578443/6338241/79ea700e-bb7b-11e4-89a0-b1622ea462e9.png)
 
