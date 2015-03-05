@@ -59,6 +59,7 @@ You now have a forked copy of WCSim. In order to work with the code, you will ne
 
 WCSim requires ROOT and GEANT to be installed on your system. As of v1.2.0, WCSim is known to work with the gcc4.3 compiler and with GEANT 4.9.4.p01.  
 
+* Check that your Geant paths are correctly set. See the document on [how to set up your Geant environment variables for WCSim](https://github.com/WCSim/WCSim/wiki/How-to-set-up-your-Geant-environment-variables-for-WCSim).
 * In your terminal, go to the WCSim directory
 * type: `make clean`, then `make rootcint`, then `make`.
 
