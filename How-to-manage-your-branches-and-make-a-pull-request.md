@@ -10,6 +10,7 @@
 
 If there have been commits made to the main WCSim develop branch since you have forked your local copy, you will need to bring your local copy of develop up to date. 
 
+* If you have not done so already, set the address for the upstream remote. To do this, type `git remote add upstream https://github.com/WCSim/WCSim.git`
 * Make sure you are on your develop branch. To do this type: `git branch` and make sure you see ` * develop ` . If you are not on your develop branch, switch to the branch by typing `git checkout develop`. 
 * To bring the code changes over to your local copy and then to merge the changes into your code, type: ` git pull upstream develop `.  
 * Your local copy of develop is now up-to-date, but if you look at your forked copy of develop on GitHub, it will still be behind. This is because you haven't updated your origin. To do this, type: `git push origin`. Now your develop branch on GitHub should look up-to-date.  
