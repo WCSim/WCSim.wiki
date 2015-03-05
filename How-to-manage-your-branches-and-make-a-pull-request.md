@@ -65,6 +65,7 @@ If the files you are working on move ahead in the upstream code (if someone else
 * Now, we will merge the changes that we just pulled on to our develop branch to our feature branch. To do this, type: `git merge develop`. 
 * If there are no conflicts, you should see a fast forward message. Your feature branch is now up-to-date. 
 * If you do get a conflict message, you will need to manually resolve them. There is a [helpful GitHub article](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/) which explains how to do this. 
+* If you have already pushed your feature branch to the origin before updating, you will need to do this again. Type: `git push origin <branchname>` 
 
 
 
