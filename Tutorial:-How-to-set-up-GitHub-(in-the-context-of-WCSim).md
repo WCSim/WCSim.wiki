@@ -42,9 +42,13 @@ Go to the [main page](https://github.com/WCSim/WCSim) for the WCSim code. By def
 
 * To fork a copy of the code, click the ![screen shot 2015-02-12 at 11 51 26 am](https://cloud.githubusercontent.com/assets/1578443/6172248/8b22e8e6-b2ad-11e4-833e-5fd5724a2574.png) button in the top right corner of the page. **You must fork the code in order to contribute to the development of WCSim.**  
 
+### A note on using HTTPS vs. SSH  
+
+Using https is the method with the quickest start up since you don't have to generate ssh keys. Older versions of git, however, may not support pushing using the https link provided on your fork's page. If you encounter this problem you can fix it by typing `git remote set-url origin https://USERNAME@github.com/USERNAME/WCSim.git `. You also must make sure you are connected in a way that allows a password prompt to pop up (or that you set up password caching). Sound like too much work? Use the ssh method instead (don't forget to set up your [ssh keys](https://help.github.com/articles/generating-ssh-keys/)). 
+
 ### Clone your fork to your computer  
 
-You now have a forked copy of WCSim. In order to work with the code, you will need to clone a copy of your fork on to your computer. We will use the https method for cloning.  
+You now have a forked copy of WCSim. In order to work with the code, you will need to clone a copy of your fork on to your computer. Here I will show the https link for cloning. If you are using the ssh method, click the ssh clone URL rather than the HTTPS one. 
 
 * Go to the repository page for your fork, if you are not there already. The URL for this page should be https://github.com/USERNAME/WCSim, with your username substituted for USERNAME. 
 * To clone a copy of your fork, copy the HTTPS clone URL from the panel on the right.  
