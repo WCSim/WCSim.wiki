@@ -17,7 +17,7 @@ If this is your first tutorial, I would recommend making a tutorial branch to wo
   
 To check that you are on the tutorial branch, type: `git branch` and make sure that you see `* tutorial`.  
 
-If you want to switch back to the development branch at any time, type `git checkout develop`. 
+If you want to switch back to the development branch at any time, commit your changes using `git commit -a -m "<commit message>"`. Then type `git checkout develop`. 
 
 ## Make the detector configuration in src/WCSimDetectorConfigs.cc  
 
