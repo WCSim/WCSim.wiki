@@ -69,6 +69,18 @@ WCSim requires ROOT and GEANT to be installed on your system. As of v1.2.0, WCSi
 
 ![screen shot 2015-02-12 at 11 27 39 am](https://cloud.githubusercontent.com/assets/1578443/6171698/30adfbf6-b2aa-11e4-8ea2-a655a21dadf6.png)  
 
+## Set your upstream remote  
+
+You will need to set a remote to point to the main version of WCSim. This will be used when you need to merge changes made by other developers on main development branch to your local copy of the development branch (this process is more clearly described in the help document on [how to keep your branches up to date](https://github.com/WCSim/WCSim/wiki/How-to-Keep-your-Branches-Up-to-Date).  
+
+To set the address of the upstream remote, type `git remote add upstream https://github.com/WCSim/WCSim.git`. To check that the remote has been set correctly, type `git remote -v`. You should see that your origin is set to your cloned version of WCSim and that your upstream is set to https://github.com/WCSim/WCSim.git. The exact address of your origin might be different depending on if you used the ssh or https method for cloning, but when you type `git remote -v` it should look something like this:
+```
+origin	git@github.com:eosullivan/WCSim.git (fetch)
+origin	git@github.com:eosullivan/WCSim.git (push)
+upstream	https://github.com/WCSim/WCSim.git (fetch)
+upstream	https://github.com/WCSim/WCSim.git (push)
+```  
+
 ## Test that your code is working  
 
 To test that WCSim is working, try running one of the test macros. We will run novis.mac, which runs 10 electrons with 5 MeV of energy in the Super-Kamiokande detector.  
