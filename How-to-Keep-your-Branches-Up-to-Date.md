@@ -9,7 +9,7 @@
 * To bring the code changes over to your local copy and then to merge the changes into your code, type: ` git pull upstream develop `.  
 * Your local copy of develop is now up-to-date, but if you look at your forked copy of develop on GitHub, it will still be behind. This is because you haven't updated your origin. To do this, type: `git push origin`. Now your develop branch on GitHub should look up-to-date.  
 
- ## What if the upstream WCSim code moves ahead while I am working?
+## What if the upstream WCSim code moves ahead while I am working?
 
 If the files you are working on move ahead in the upstream code (if someone else's pull request is merged in, for example), you will need to update your feature branch to include these changes.  
 * Make sure that you have committed your code changes to your feature branch by typing `git commit -a -m "<message>" `.
