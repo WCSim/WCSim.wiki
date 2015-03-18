@@ -75,8 +75,8 @@ You will need to set a remote to point to the main version of WCSim. This will b
 
 To set the address of the upstream remote, type `git remote add upstream https://github.com/WCSim/WCSim.git`. To check that the remote has been set correctly, type `git remote -v`. You should see that your origin is set to your cloned version of WCSim and that your upstream is set to https://github.com/WCSim/WCSim.git. The exact address of your origin might be different depending on if you used the ssh or https method for cloning, but when you type `git remote -v` it should look something like this:
 ```
-origin	git@github.com:eosullivan/WCSim.git (fetch)
-origin	git@github.com:eosullivan/WCSim.git (push)
+origin	git@github.com:USERNAME/WCSim.git (fetch)
+origin	git@github.com:USERNAME/WCSim.git (push)
 upstream	https://github.com/WCSim/WCSim.git (fetch)
 upstream	https://github.com/WCSim/WCSim.git (push)
 ```  
