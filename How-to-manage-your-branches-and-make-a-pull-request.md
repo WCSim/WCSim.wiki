@@ -1,21 +1,12 @@
 ## In this help document you will learn:
-* How to keep your local develop branch up to date
 * How to create a branch
 * The naming convention we will use for branches 
 * How to commit using git
 * How to make a pull request
-* How to update your feature branch if the upstream code moves ahead
-
-## Updating your development branch on your local fork
-
-If there have been commits made to the main WCSim develop branch since you have forked your local copy, you will need to bring your local copy of develop up to date. 
-
-* If you have not done so already, set the address for the upstream remote. To do this, type `git remote add upstream https://github.com/WCSim/WCSim.git`
-* Make sure you are on your develop branch. To do this type: `git branch` and make sure you see ` * develop ` . If you are not on your develop branch, switch to the branch by typing `git checkout develop`. 
-* To bring the code changes over to your local copy and then to merge the changes into your code, type: ` git pull upstream develop `.  
-* Your local copy of develop is now up-to-date, but if you look at your forked copy of develop on GitHub, it will still be behind. This is because you haven't updated your origin. To do this, type: `git push origin`. Now your develop branch on GitHub should look up-to-date.  
 
 ## Making a branch in git
+
+If there have been commits made to the main WCSim develop branch since you have forked your local copy, you will need to bring your local copy of develop up to date. See the article on [how to keep your branches up to date](https://github.com/WCSim/WCSim/wiki/How-to-Keep-your-Branches-Up-to-Date) for information on how to do this. 
 
 When we are working on the code, we will isolate our new work from our main code by making a branch. This will allow us to keep our main development branch unchanged, and will allow us to easily commit just the changes we want to make.
 
@@ -24,6 +15,10 @@ The naming convention for branches for code enhancements are feature/description
 To make a new branch on your local copy of your fork, go to the WCSim directory on your terminal and type: `git checkout -b <branchname> `  
 
 Now if you type `git branch` you should see: ` * <branchname>`  
+
+## Working on your branch  
+
+As you are working on your new feature branch, other developers might be adding code to the upstream WCSim development branch. If someone has a pull request approved before you and if the files that are changed impact your work, you will need to merge the changes on to your feature branch. See the article on [how to keep your branches up to date ](https://github.com/WCSim/WCSim/wiki/How-to-Keep-your-Branches-Up-to-Date#what-if-the-upstream-wcsim-code-moves-ahead-while-i-am-working) for more information on how to do this. 
 
 ## Committing your code 
 
@@ -55,20 +50,7 @@ When you are ready to submit your pull request, select the ![screen shot 2015-02
 
 Everyone involved in developing the WCSim code is now welcome to comment on your proposed change. People might have suggestions for how to improve your code, and you can implement these changes **without** submitting a new pull request. When the community is happy with the proposed code, it is merged into the development branch of WCSim by one of the WCSim administrators. 
 
-## What if the upstream WCSim code moves ahead while I am working?
-
-If the files you are working on move ahead in the upstream code (if someone else's pull request is merged in, for example), you will need to update your feature branch to include these changes.  
-* Make sure that you have committed your code changes to your feature branch by typing `git commit -a -m "<message>" `.
-* Switch to your develop branch by typing: `git checkout develop `.
-* Update your local develop branch in the same way as you did before you started your feature branch. Type `git pull upstream develop `, then update the origin by typing `git push origin`. 
-* Switch back to your feature branch by typing ` git checkout <branchname> `. 
-* Now, we will merge the changes that we just pulled on to our develop branch to our feature branch. To do this, type: `git merge develop`. 
-* If there are no conflicts, you should see a fast forward message. Your feature branch is now up-to-date. 
-* If you do get a conflict message, you will need to manually resolve them. There is a [helpful GitHub article](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/) which explains how to do this. 
-* If you have already pushed your feature branch to the origin before updating, you will need to do this again. Type: `git push origin <branchname>` 
-
 ## Further Reading  
 * A good article on commands used to manage branches can be found [here](https://www.atlassian.com/git/tutorials/using-branches).
 * The GitHub help article on making pull requests can be found [here](https://help.github.com/articles/using-pull-requests/).  
-* The GitHub help article on keeping your fork synced can be found [here](https://help.github.com/articles/syncing-a-fork/).
 
