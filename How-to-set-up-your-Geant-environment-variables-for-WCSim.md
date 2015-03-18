@@ -14,7 +14,7 @@ setenv DATADIR  /var/phy/project/hep/neutrino/soft/geant4/data-files
 setenv G4LEVELGAMMADATA       ${DATADIR}/PhotonEvaporation2.1
 setenv G4RADIOACTIVEDATA      ${DATADIR}/RadioactiveDecay3.3
 setenv G4LEDATA               ${DATADIR}/G4EMLOW6.19
-setenv G4NEUTRONHPDATA        ${DATADIR}/G4NDL3.13
+setenv G4NEUTRONHPDATA        ${DATADIR}/G4NDL3.14
 setenv G4ABLADATA             ${DATADIR}/G4ABLA3.0
 
 setenv G4UI_USE_TERMINAL 1
