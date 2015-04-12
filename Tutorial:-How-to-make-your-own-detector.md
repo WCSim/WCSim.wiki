@@ -26,33 +26,58 @@ If you want to switch back to the development branch at any time, commit your ch
 We will use SetSuperKGeometry() as the template for our new detector. 
 * Copy the SetSuperKGeometry() function in WCSimDetectorConfigs.cc and paste it
 * Rename the new function SetTestGeometry()   
-
-![screen shot 2015-02-11 at 12 19 08 pm](https://cloud.githubusercontent.com/assets/1578443/6152079/581fef90-b1e8-11e4-91fe-56c48137bf1a.png)
-
+```C++
+void WCSimDetectorConstruction::SetTestGeometry()
+{
+WCSimPMTObject * PMT = CreatePMTObject("PMT20inch", "glassFaceWCPMT");
+WCPMTName = PMT->GetPMTName();
+WCPMTExposeHeight = PMT->GetExposeHeight();
+WCPMTRadius = PMT->GetRadius();
+WCPMTGlassThickness = PMT->GetPMTGlassThickness();
+WCIDDiameter = 33.6815*m; //16.900*2*cos(2*pi*rad/75)*m; //inner detector diameter
+WCIDHeight = 36.200*m; //"" "" height
+WCBarrelPMTOffset = 0.0715*m; //offset from vertical
+WCBarrelNumPMTHorizontal = 150;
+WCBarrelNRings = 17.;
+WCPMTperCellHorizontal= 4;
+WCPMTperCellVertical = 3;
+WCCapPMTSpacing = 0.707*m; // distance between centers of top and bottom pmts
+WCCapEdgeLimit = 16.9*m;
+WCBlackSheetThickness = 2.0*cm;
+WCAddGd = false;
+}
+```
 ### Change the type of photodetector  
 
 The first few lines of the function deal with the PMT properties. To change the type of PMT in the detector, change the key word in the bracket of the CreatePMTObject function. Available options are: PMT20inch, PMT8inch, PMT10inch, PMT10inchHQE, PMT12inchHQE, HPD20inchHQE, and HPD12inchHQE. Let's use 8 inch PMTs in our detector.
 
 * Change the key word in CreatePMTObject from PMT20inch to PMT8inch  
-
-![slide1](https://cloud.githubusercontent.com/assets/1578443/6152688/1f665afe-b1ed-11e4-8248-e5bbb7e8a2e4.png)
+```C++
+WCSimPMTObject * PMT = CreatePMTObject("PMT8inch", "glassFaceWCPMT");
+```
 
 ### Change the diameter of the detector
 
 WCSim builds cylindrical detectors (except for the default HK design which is a separate section of the code). We can change the diameter of the cylinder which will make up the inner detector. Let’s make this value 30 meters.  
 
 * Change the WCIDDiameter value to 30.0*m 
-![slide02](https://cloud.githubusercontent.com/assets/1578443/6152832/3bdee3d0-b1ee-11e4-8d0f-0b18a527ad54.png)   
-
+```C++
+WCIDDiameter = 30.0*m;
+```  
 ### Change the height of the detector  
 You can also specify the height of your inner detector. Let’s change the height to 20 meters. 
 * Change the value of WCIDHeight to 20.0*m
-![slide03](https://cloud.githubusercontent.com/assets/1578443/6152893/8ecc8aac-b1ee-11e4-9ee5-87611e080ebc.png)  
+```C++
+WCIDDiameter = 20.0*m;
+```  
 
 ### Change the PMT offset
 WCBarrelPMTOffset is the width of the vertical stripe left at the top and bottom of the detector for the cap. We can change this parameter, and we would like it to be larger than the WCPMTExposeHeight (which for an 8” PMT is 91.6 mm) so that the cap PMTs do not block the side PMTs.
-* Change WCBarrelPMTOffset to 0.1*m
-![slide04](https://cloud.githubusercontent.com/assets/1578443/6152950/f45b038a-b1ee-11e4-8946-f4fa9d7ee338.png)    
+* Change WCBarrelPMTOffset to 0.1*m  
+```C++
+WCBarrelPMTOffset = 20.0*m;
+```  
+
 ![slide11](https://cloud.githubusercontent.com/assets/1578443/6153305/c17cf01a-b1f1-11e4-9579-e63070ff7e2e.png)  
 
 ### Change the number of PMTs per cell
@@ -60,8 +85,10 @@ WCBarrelPMTOffset is the width of the vertical stripe left at the top and bottom
 PMTs are placed in the detector in rectangular groupings called cells. You can specify the number of PMTs which are placed horizontally and vertically in a cell. If the number of PMTs in a cell does not evenly divide the total number of PMTs necessary, an extra tower with the appropriate number of PMTs will be added. Let’s change our cell dimension from 4x3 PMTs to 6x2. 
 * Change WCPMTperCellHorizonal to 6
 * Change WCPMTperCellVertical to 2
-
-![slide04](https://cloud.githubusercontent.com/assets/1578443/6153478/ecfee9ea-b1f2-11e4-9399-f902992912f0.png)
+```C++
+WCPMTperCellHorizontal= 6;
+WCPMTperCellVertical = 2;
+```
 ![slide12](https://cloud.githubusercontent.com/assets/1578443/6153474/e3a22588-b1f2-11e4-9b62-8f8ca27dac95.png)
 
 ### Specify the number of PMT cells
@@ -69,30 +96,40 @@ PMTs are placed in the detector in rectangular groupings called cells. You can s
 You can directly specify the number of PMTs you want to place circumferentially using WCBarrelNumPMTHorizontal, and the number of rings of cells you want to place vertically using WCBarrelNRings. Alternatively, you can specify what photocoverage you want and use that to calculate these values. Let’s specify a 40% photocoverage and use a formula for WCBarrelNumPMTHorizontal and WCBarrelNRings. You can copy this from the DUSEL detector configurations.
 * Add the line: `WCPMTPercentCoverage   = 40.0;`
 * Cut and paste the formula for  WCBarrelNumPMTHorizontal and WCBarrelNRings.
-![slide06](https://cloud.githubusercontent.com/assets/1578443/6153552/5d494a06-b1f3-11e4-933c-423438af7e85.png)
-
+```C++
+ WCPMTPercentCoverage = 40.0;
+WCBarrelNumPMTHorizontal = round(WCIDDiameter*sqrt(pi*WCPMTPercentCoverage)/(10.0*WCPMTRadius));
+WCBarrelNRings = round(((WCBarrelNumPMTHorizontal*((WCIDHeight-2*WCBarrelPMTOffset)/(pi*WCIDDiameter)))/WCPMTperCellVertical));
+```
 
 ### Set the spacing of the PMTs on the top and bottom caps of the detector  
 The WCCapPMTSpacing variable sets the centre-to-centre spacing of the PMTs on the caps. Again, we could hard code this, but instead we will just calculate what it should be to match the spacing on the walls of the cylinder. Once again, you can copy this from the DUSEL detector configurations.
 * Copy the formula for WCCapPMTSpacing from the DUSEL configurations.   
-![slide07](https://cloud.githubusercontent.com/assets/1578443/6153573/8b1c3ef2-b1f3-11e4-89c8-ad262dac495d.png)
+```C++
+ WCCapPMTSpacing = (pi*WCIDDiameter/WCBarrelNumPMTHorizontal); // distance between centers of top and bottom pmts
+```   
 
 ### Set the boundary for PMT placement on the cap  
 WCCapEdgeLimit sets the maximum distance between the centre of the cap and the outer edge of a PMT placed on a cap. To ensure all of the PMTs stay in the detector volume, we want this to be the radius of the inner detector, minus the radius of the PMT.   
 * Set `WCCapEdgeLimit = WCIDDiameter/2.0 -WCPMTRadius;`  
-![slide08](https://cloud.githubusercontent.com/assets/1578443/6153701/8d263dd2-b1f4-11e4-98f3-587ccb040205.png)
+```C++
+WCCapEdgeLimit = WCIDDiameter/2.0 - WCPMTRadius;
+```
 
 ### Set the thickness of the blacksheet  
 Blacksheet is the material which goes around the back of the PMTs to reduce reflections and to optically separate the inner and outer detector. The thickness of the blacksheet in SK is 2 cm. Change it to 1 cm in our configuration. 
 * Set `WCBlackSheetThickness = 1.0*cm;` 
-![slide09](https://cloud.githubusercontent.com/assets/1578443/6153702/8e3b0f22-b1f4-11e4-843f-741ae3d5bfae.png)
+```C++
+WCBlackSheetThickness = 2.0*cm;
+```
 ![slide13](https://cloud.githubusercontent.com/assets/1578443/6153792/27d4d488-b1f5-11e4-8677-1fbe02306dcf.png)  
 
 ### Add Gadolinium to the detector  
 The WCAddGd option uses the GEANT default properties for Gd in water. We will change this from false to true so that we have a Gd loaded detector. 
 * Set `WCAddGd = true;`  
-![slide10](https://cloud.githubusercontent.com/assets/1578443/6153844/729a34d6-b1f5-11e4-810b-aedd81dabee5.png)  
-
+```C++
+WCAddGd = true;
+```  
 **Congratulations! You have made a new detector configuration!!!**  
 ## Now for some bookkeeping...  
 
