@@ -83,9 +83,9 @@ upstream	https://github.com/WCSim/WCSim.git (push)
 
 ## Test that your code is working  
 
-To test that WCSim is working, try running one of the test macros. We will run novis.mac, which runs 10 electrons with 5 MeV of energy in the Super-Kamiokande detector.  
+To test that WCSim is working, try running one of the test macros. We will run WCSim.mac, which runs 10 electrons with 500 MeV of energy in the Super-Kamiokande detector.  
 
-* type: `./bin/Linux-g++/WCSim novis.mac`
+* type: `./bin/Linux-g++/WCSim WCSim.mac`
 
 ### You now have a working copy of WCSim! 
 
