@@ -75,7 +75,7 @@ WCIDDiameter = 20.0*m;
 WCBarrelPMTOffset is the width of the vertical stripe left at the top and bottom of the detector for the cap. We can change this parameter, and we would like it to be larger than the WCPMTExposeHeight (which for an 8” PMT is 91.6 mm) so that the cap PMTs do not block the side PMTs.
 * Change WCBarrelPMTOffset to 0.1*m  
 ```C++
-WCBarrelPMTOffset = 20.0*m;
+WCBarrelPMTOffset = 0.1*m;
 ```  
 
 ![slide11](https://cloud.githubusercontent.com/assets/1578443/6153305/c17cf01a-b1f1-11e4-9579-e63070ff7e2e.png)  
@@ -93,20 +93,20 @@ WCPMTperCellVertical = 2;
 
 ### Specify the number of PMT cells
 
-You can directly specify the number of PMTs you want to place circumferentially using WCBarrelNumPMTHorizontal, and the number of rings of cells you want to place vertically using WCBarrelNRings. Alternatively, you can specify what photocoverage you want and use that to calculate these values. Let’s specify a 40% photocoverage and use a formula for WCBarrelNumPMTHorizontal and WCBarrelNRings. You can copy this from the DUSEL detector configurations.
+You can directly specify the number of PMTs you want to place circumferentially using WCBarrelNumPMTHorizontal, and the number of rings of cells you want to place vertically using WCBarrelNRings. Alternatively, you can specify what photocoverage you want and use that to calculate these values. Let’s specify a 40% photocoverage and use a formula for WCBarrelNumPMTHorizontal and WCBarrelNRings. You can copy this from the SuperK detector configurations.
 * Add the line: `WCPMTPercentCoverage   = 40.0;`
-* Cut and paste the formula for  WCBarrelNumPMTHorizontal and WCBarrelNRings.
+* Cut and paste the formulae for  WCBarrelNumPMTHorizontal and WCBarrelNRings.
 ```C++
- WCPMTPercentCoverage = 40.0;
+WCPMTPercentCoverage = 40.0;
 WCBarrelNumPMTHorizontal = round(WCIDDiameter*sqrt(pi*WCPMTPercentCoverage)/(10.0*WCPMTRadius));
 WCBarrelNRings = round(((WCBarrelNumPMTHorizontal*((WCIDHeight-2*WCBarrelPMTOffset)/(pi*WCIDDiameter)))/WCPMTperCellVertical));
 ```
 
 ### Set the spacing of the PMTs on the top and bottom caps of the detector  
-The WCCapPMTSpacing variable sets the centre-to-centre spacing of the PMTs on the caps. Again, we could hard code this, but instead we will just calculate what it should be to match the spacing on the walls of the cylinder. Once again, you can copy this from the DUSEL detector configurations.
-* Copy the formula for WCCapPMTSpacing from the DUSEL configurations.   
+The WCCapPMTSpacing variable sets the centre-to-centre spacing of the PMTs on the caps. Again, we could hard code this, but instead we will just calculate what it should be to match the spacing on the walls of the cylinder. Once again, you can copy this from the SuperK detector configurations.
+* Copy the formula for WCCapPMTSpacing from the SuperK configurations.   
 ```C++
- WCCapPMTSpacing = (pi*WCIDDiameter/WCBarrelNumPMTHorizontal); // distance between centers of top and bottom pmts
+WCCapPMTSpacing = (pi*WCIDDiameter/WCBarrelNumPMTHorizontal); // distance between centers of top and bottom pmts
 ```   
 
 ### Set the boundary for PMT placement on the cap  
@@ -120,7 +120,7 @@ WCCapEdgeLimit = WCIDDiameter/2.0 - WCPMTRadius;
 Blacksheet is the material which goes around the back of the PMTs to reduce reflections and to optically separate the inner and outer detector. The thickness of the blacksheet in SK is 2 cm. Change it to 1 cm in our configuration. 
 * Set `WCBlackSheetThickness = 1.0*cm;` 
 ```C++
-WCBlackSheetThickness = 2.0*cm;
+WCBlackSheetThickness = 1.0*cm;
 ```
 ![slide13](https://cloud.githubusercontent.com/assets/1578443/6153792/27d4d488-b1f5-11e4-8677-1fbe02306dcf.png)  
 
