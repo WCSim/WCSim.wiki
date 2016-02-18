@@ -9,7 +9,7 @@ Want to impress your friends by making your own virtual water Cherenkov detector
 The relevant files we will be looking at are:
 * src/WCSimDetectorConfigs.cc (This file is the real work horse where we will do most of the changes)
 * include/WCSimDetectorContruction.hh (We only need this file to declare the new detector function)
-* vis.mac (We will use this as a template to make our own macro which will construct the new detector)
+* WCSim.mac (We will use this as a template to make our own macro which will construct the new detector)
 * src/WCSimDetectorMessenger.cc (This controls what can be specified in the macro. We will need to add in the new detector to the list of available configurations to construct.) 
 
 ## Getting started
@@ -155,10 +155,10 @@ Still in src/WCSimDetectorMessenger.cc,
 
 ## Use a macro to visualize our new detector and to simulate events.   
  
-### Use vis.mac as a template for the macro  
-vis.mac is an example macro which simulates and visualizes a detector and runs 100 mu+ particles with 1000MeV of energy. We will use this as our template.
-* Open vis.mac
-* Rename it vis_test.mac  
+### Use WCSim.mac as a template for the macro  
+WCSim.mac is an example macro which simulates and visualizes a detector and runs 10 electrons with 500 MeV of energy. We will use this as our template.
+* Open WCSim.mac
+* Rename it WCSim_test.mac  
 
 ### Include the name of the new detector in the macro  
 
@@ -168,61 +168,22 @@ In the macro, we will tell WCSim to build the Test geometry.
 
 ![slide17](https://cloud.githubusercontent.com/assets/1578443/6154188/bec12bc4-b1f7-11e4-9d82-31ac614f6193.png)  
 
-### Compile WCSim and run vis_test.mac  
+### Compile WCSim and run WCSim_test.mac  
 
 * Recompile WCSim (in the main directory of WCSim, type: `make`)
-* To run the macro, in the main directory of WCSim type: `bin/Linux-g++/WCSim vis_test.mac`
+* To run the macro, in the main directory of WCSim type: `bin/Linux-g++/WCSim WCSim_test.mac`
 * A window should pop up with the visualization of your detector
-* The program will simulate 100 muons in your detector  
+* The program will simulate 10 electrons in your detector  
 
 ![slide18](https://cloud.githubusercontent.com/assets/1578443/6154571/b55be6a2-b1fa-11e4-800d-61282db0462c.jpg)
 
 ### You have now learned how to simulate a detector in WCSim! This is a fundamental ability of this program.  
 Other things you can try:
-* Change the length of your cylinder by varying the WCIDHeight parameter. When you run vis_test.mac, you should see the change.
-* Try changing the mu- particles to e-
+* Uncomment the line `/control/execute visRayTracer.mac` to visualize your detector. You will notice, though, that the simulation runs much slower.
+* Change the length of your cylinder by varying the WCIDHeight parameter. When you run WCSim_test.mac, you should see the change.
+* Try changing the e- particles to mu-
 * Try adding in different types of PMTs. Because different PMTs have different values for WCPMTExposeHeight, you might need to set WCBarrelPMTOffset=WCPMTExposeHeight to ensure the cap PMTs don’t overlap with the side PMTs. 
-* Use novis.mac to simulate events in your detector. You lose the ability to visualize your detector, but you will notice that the simulation runs much faster.  
 * Do the tutorial on [how to add your own photosensor](https://github.com/WCSim/WCSim/wiki/Tutorial:-How-to-add-your-own-photdetector) and try making a new detector configuration with your photosensor. 
 
 Further reading
-* The [detector documentation](https://github.com/WCSim/WCSim/tree/develop/doc) contains more information on setting up a detector in WCSim. Some of the figures in this tutorial were copied from the manual. 
-
-
-
-
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
-
-
+* The [detector documentation](https://github.com/WCSim/WCSim/tree/develop/doc) contains more information on setting up a detector in WCSim. Some of the figures in this tutorial were copied from the manual.
