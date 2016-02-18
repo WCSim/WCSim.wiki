@@ -164,7 +164,8 @@ WCSim.mac is an example macro which simulates and visualizes a detector and runs
 
 In the macro, we will tell WCSim to build the Test geometry. 
 * Add the line: `/WCSim/WCgeom Test`
-* Uncomment the line: `/WCSim/Construct`  
+* Uncomment the line: `/WCSim/Construct`
+* Uncomment the line: `/control/execute visOGLSX.mac`
 
 ![slide17](https://cloud.githubusercontent.com/assets/1578443/6154188/bec12bc4-b1f7-11e4-9d82-31ac614f6193.png)  
 
@@ -179,7 +180,7 @@ In the macro, we will tell WCSim to build the Test geometry.
 
 ### You have now learned how to simulate a detector in WCSim! This is a fundamental ability of this program.  
 Other things you can try:
-* Uncomment the line `/control/execute visRayTracer.mac` to visualize your detector. You will notice, though, that the simulation runs much slower.
+* Comment out the line `/control/execute visOGLSX.mac`. You lose the ability to visualize your detector, but you will notice that the simulation runs much faster.
 * Change the length of your cylinder by varying the WCIDHeight parameter. When you run WCSim_test.mac, you should see the change.
 * Try changing the e- particles to mu-
 * Try adding in different types of PMTs. Because different PMTs have different values for WCPMTExposeHeight, you might need to set WCBarrelPMTOffset=WCPMTExposeHeight to ensure the cap PMTs don’t overlap with the side PMTs. 
