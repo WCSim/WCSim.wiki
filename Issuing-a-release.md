@@ -49,4 +49,5 @@ There are two cases
 - Merge the WCSim/Validation PR
   - **REMEMBER** to delete the `new_ref` branch afterwards
 - From `https://github.com/WCSim/WCSim`, click the red cross (top of the page, next to the latest commit message). From here, rerun the failed jobs (the `build_and_physics_test.yml` job, that you cancelled)
+  - If the cross isn't red, then for some reason that job wasn't connected to the current release. Go to https://github.com/WCSim/WCSim/actions/workflows/build_and_physics_test.yml and rerun the top one associated with your release
 - Check that the `build_and_physics_test.yml` job passes
