@@ -39,6 +39,7 @@ There are two cases
 - Wait for the one job at https://github.com/WCSim/WCSim/actions/workflows/on_tag.yml to finish
   - This should automatically create a PR in [WCSim/Validation](https://github.com/WCSim/Validation)
 - Check that all CI jobs have contributed to the WCSim/Validation PR
+  - Ensure you have a clone of the WCSim/Validation repo (strongly suggest cloning using `--depth=1`!), and that you have GitHub's CLI tools installed (e.g. https://github.com/cli/cli/blob/trunk/docs/install_linux.md#rpm), then run `./check_commits.sh <PRNUM>`, where `<PRNUM>` is the PR number for the WCSim/Validation PR that was automated created by the CI job
 - Check the WCSim/Validation PR on the web
   - `WCSimSHA` should have updated
   - Search for `txt` files. `geofile` & `bad` files should only be changed if you expect it (from the PRs CI)
