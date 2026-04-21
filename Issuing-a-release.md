@@ -1,5 +1,7 @@
 # Issuing a release
 
+These instructions are for WCSim managers only (you must have appropriate permissions to perform most of these tasks)
+
 ## The release
 - Merge the PR(s) you want to include in the release
 - Edit `RELEASENOTES.md` to include the new release number, date, and a brief summary of every PR in the release (and what changed)
